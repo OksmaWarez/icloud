@@ -29,6 +29,7 @@ export default defineConfig({
           { text: 'Sideloading without Setup.app', link: '/guides/misc/sideloading-without-setupapp' },
           { text: 'iTunes Syncing without Setup.app', link: '/guides/misc/itunes-syncing-without-setupapp' },
           { text: 'Pwning with checkm8-a5', link: '/guides/misc/pwning-with-checkm8-a5' },
+          { text: 'Bypassing MDM', link: '/guides/misc/bypassing-mdm' },
         ]
       }
     ],
