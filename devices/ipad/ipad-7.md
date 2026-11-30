@@ -11,8 +11,8 @@ description: Different firmware versions will require different steps to bypass 
 
 ## iPad (7th Gen)
 
-| From | To | Hello Screen |
-| --- | --- | --- |
-| 13.1 | 18.7.10 | [Using bookra1n (checkm8)](/guides/using-bookra1n-checkm8) |
+| From | To | Hello Screen | Passcode Screen |
+| --- | --- | --- | --- |
+| 13.1 | 18.7.10 | [Using bookra1n (checkm8)](/guides/using-bookra1n-checkm8) | [Restoring with Activation Tickets](/guides/restoring-with-activation-tickets) |
 
 <footer class="device-footer"><p>For educational purposes only. Respect ownership and legal restrictions.</p></footer>
