@@ -99,7 +99,7 @@ iPad Pros are more difficult to identify (They have two series!). Find your CPU 
 | iPad Pro (4th Gen, M2) (11", 2022) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
 | [iPad Pro (5th Gen, M1) (2021)](/devices/ipad-pro/ipad-pro-5th-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
 | iPad Pro (3rd Gen, M1) (11", 2021) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
-| [iPad Pro (4th Gen, A12Z) (12.9"", 2020)](/devices/ipad-pro/ipad-pro-4th-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> | 
+| [iPad Pro (4th Gen, A12Z) (12.9", 2020)](/devices/ipad-pro/ipad-pro-4th-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
 | iPad Pro (2nd Gen, A12X) (11", 2020) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
 | [iPad Pro (3rd Gen, A12X) (12.9", 2018)](/devices/ipad-pro/ipad-pro-3rd-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
 | iPad Pro (A12X, 11", 2018) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |

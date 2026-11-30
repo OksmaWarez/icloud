@@ -5,7 +5,7 @@ layout: home
 hero:
   name: "iCloud Bypass Guide"
   tagline: A complete iCloud bypassing guide, from stock to bypassed.
-  
+
   actions:
     - theme: brand
       text: Compatibility Chart

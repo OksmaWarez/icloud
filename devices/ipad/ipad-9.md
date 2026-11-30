@@ -11,11 +11,11 @@ description: Different firmware versions will require different steps to bypass 
 
 ## iPad (9th Gen)
 
-| From | To | Hello Screen |
-| --- | --- | --- |
-| 26.2 (26.2 beta 2) | 27.0.1 | [Using Bookra1n (usbliter8)](/guides/using-bookra1n-usbliter8) |
-| 18.6.1 | 26.1 (26.2 beta 1) | [Using Hackt1vator (A12+)](/guides/using-hackt1vator-a12) |
-| 18.0 | 18.6 | [Using Bookra1n](/guides/using-bookra1n) |
-| 15.0 | 17.7 | [Using Hackt1vator (A12+)](/guides/using-hackt1vator-a12) |
+| From | To | Hello Screen | Passcode Screen |
+| --- | --- | --- | --- |
+| 26.2 (26.2 beta 2) | 27.0.1 | [Using Bookra1n (usbliter8)](/guides/using-bookra1n-usbliter8) | [Restoring with Activation Tickets (usbliter8)](/guides/restoring-with-activation-tickets-usbliter8) |
+| 18.6.1 | 26.1 (26.2 beta 1) | [Using Hackt1vator (A12+)](/guides/using-hackt1vator-a12) | ^^ |
+| 18.0 | 18.6 | [Using Bookra1n](/guides/using-bookra1n) | ^^ |
+| 15.0 | 17.7 | [Using Hackt1vator (A12+)](/guides/using-hackt1vator-a12) | ^^ |
 
 <footer class="device-footer"><p>For educational purposes only. Respect ownership and legal restrictions.</p></footer>

@@ -21,7 +21,7 @@ A computer running Windows with the [BobikA5](https://github.com/bablaerrr/bobik
 
 ### Running BobikA5
 
-1. Download and extract BobikA5 to an easily accessible location on your computer. 
+1. Download and extract BobikA5 to an easily accessible location on your computer.
   - Install drivers if needed using the `install this if u dont have drivers.msi` file.
 2. Run `BobikA5.exe`
 3. Connect your device to your computer with a USB cable.
