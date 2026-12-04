@@ -13,8 +13,10 @@ description: Different firmware versions will require different steps to bypass 
 
 | From | To | Hello Screen |
 | --- | --- | --- |
-| 18.6.1 | 26.1 (26.2 beta 1) | [Using Hackt1vator (A12+)](/guides/using-hackt1vator-a12) |
+| 18.6.1 | 26.1[^1] | [Using Hackt1vator (A12+)](/guides/using-hackt1vator-a12) |
 | 18.0 | 18.6 | [Using Bookra1n](/guides/using-bookra1n) |
 | 15.0 | 17.7 | [Using Hackt1vator (A12+)](/guides/using-hackt1vator-a12) |
+
+[^1]: While bypassing is possible on iOS versions up to 26.2 beta 1, the chances of this version being on an iDevice is very rare, and thus is excluded.
 
 <footer class="device-footer"><p>For educational purposes only. Respect ownership and legal restrictions.</p></footer>

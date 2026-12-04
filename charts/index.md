@@ -28,15 +28,15 @@ Have a Plus/Pro/Mini variant of an iPhone and can't find a chart for it? Use the
 | iPhone Duo | <span class="status status--none">None</span> |
 | iPhone 18 | <span class="status status--none">None</span> |
 | iPhone 17e | <span class="status status--none">None</span> |
-| [iPhone Air](/devices/iphone/iphone-air) | <span class="status status--compatible">iOS 26.1 (26.2 beta 1)</span> |
-| [iPhone 17](/devices/iphone/iphone-17) | <span class="status status--compatible">iOS 26.1 (26.2 beta 1)</span> |
-| [iPhone 16e](/devices/iphone/iphone-16e) | <span class="status status--compatible">iOS 26.1 (26.2 beta 1)</span> |
-| [iPhone 16](/devices/iphone/iphone-16) | <span class="status status--compatible">iOS 26.1 (26.2 beta 1)</span> |
-| [iPhone 15](/devices/iphone/iphone-15) | <span class="status status--compatible">iOS 26.1 (26.2 beta 1)</span> |
-| [iPhone 14](/devices/iphone/iphone-14) | <span class="status status--compatible">iOS 26.1 (26.2 beta 1)</span> |
-| [iPhone SE (3rd Gen, 2022)](/devices/iphone/iphone-se-3) | <span class="status status--compatible">iOS 26.1 (26.2 beta 1)</span> |
-| [iPhone 13](/devices/iphone/iphone-13) | <span class="status status--compatible">iOS 26.1 (26.2 beta 1)</span> |
-| [iPhone 12](/devices/iphone/iphone-12) | <span class="status status--compatible">iOS 26.1 (26.2 beta 1)</span> |
+| [iPhone Air](/devices/iphone/iphone-air) | <span class="status status--compatible">iOS 26.1[^1]</span> |
+| [iPhone 17](/devices/iphone/iphone-17) | <span class="status status--compatible">iOS 26.1[^1]</span> |
+| [iPhone 16e](/devices/iphone/iphone-16e) | <span class="status status--compatible">iOS 26.1[^1]</span> |
+| [iPhone 16](/devices/iphone/iphone-16) | <span class="status status--compatible">iOS 26.1[^1]</span> |
+| [iPhone 15](/devices/iphone/iphone-15) | <span class="status status--compatible">iOS 26.1[^1]</span> |
+| [iPhone 14](/devices/iphone/iphone-14) | <span class="status status--compatible">iOS 26.1[^1]</span> |
+| [iPhone SE (3rd Gen, 2022)](/devices/iphone/iphone-se-3) | <span class="status status--compatible">iOS 26.1[^1]</span> |
+| [iPhone 13](/devices/iphone/iphone-13) | <span class="status status--compatible">iOS 26.1[^1]</span> |
+| [iPhone 12](/devices/iphone/iphone-12) | <span class="status status--compatible">iOS 26.1[^1]</span> |
 | [iPhone SE (2nd Gen, 2020)](/devices/iphone/iphone-se-2) | <span class="status status--latest">iOS 27.2.1</span> |
 | [iPhone 11](/devices/iphone/iphone-11) | <span class="status status--latest">iOS 27.2.1</span> |
 | [iPhone XS Max](/devices/iphone/iphone-xs-max) | <span class="status status--latest">iOS 18.7.12</span> |
@@ -61,8 +61,8 @@ Have a Plus/Pro/Mini variant of an iPhone and can't find a chart for it? Use the
 
 | Model | Latest bypassable iPadOS version |
 | --- | --- |
-| [iPad (11th Gen)](/devices/ipad/ipad-11) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
-| [iPad (10th Gen)](/devices/ipad/ipad-10) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
+| [iPad (11th Gen)](/devices/ipad/ipad-11) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
+| [iPad (10th Gen)](/devices/ipad/ipad-10) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
 | [iPad (9th Gen)](/devices/ipad/ipad-9) | <span class="status status--latest">iPadOS 27.2.1</span> |
 | [iPad (8th Gen)](/devices/ipad/ipad-8) | <span class="status status--latest">iPadOS 26.7.1</span> |
 | [iPad (7th Gen)](/devices/ipad/ipad-7) | <span class="status status--latest">iPadOS 18.7.12</span> |
@@ -77,8 +77,8 @@ Have a Plus/Pro/Mini variant of an iPhone and can't find a chart for it? Use the
 | Model | Latest bypassable iPadOS version |
 | --- | --- |
 | iPad Mini (8th Gen) | <span class="status status--none">None</span> |
-| [iPad Mini (7th Gen)](/devices/ipad-mini/ipad-mini-7th-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
-| [iPad Mini (6th Gen)](/devices/ipad-mini/ipad-mini-6th-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
+| [iPad Mini (7th Gen)](/devices/ipad-mini/ipad-mini-7th-gen) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
+| [iPad Mini (6th Gen)](/devices/ipad-mini/ipad-mini-6th-gen) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
 | [iPad Mini (5th Gen)](/devices/ipad-mini/ipad-mini-5th-gen) | <span class="status status--latest">iPadOS 26.7.1</span> |
 | [iPad Mini (4th Gen)](/devices/ipad-mini/ipad-mini-4th-gen) | <span class="status status--latest">iPadOS 15.8.8</span> |
 | [iPad Mini (3rd Gen)](/devices/ipad-mini/ipad-mini-3rd-gen) | <span class="status status--latest">iOS 12.5.8</span> |
@@ -93,16 +93,16 @@ iPad Pros are more difficult to identify (They have two series!). Find your CPU 
 
 | Model | Latest bypassable iPadOS version |
 | --- | --- |
-| [iPad Pro (8th Gen, M5)](/devices/ipad-pro/ipad-pro-8th-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
-| [iPad Pro (7th Gen, M4)](/devices/ipad-pro/ipad-pro-7th-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
-| [iPad Pro (6th Gen, M2)](/devices/ipad-pro/ipad-pro-6th-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
-| iPad Pro (4th Gen, M2) (11", 2022) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
-| [iPad Pro (5th Gen, M1) (2021)](/devices/ipad-pro/ipad-pro-5th-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
-| iPad Pro (3rd Gen, M1) (11", 2021) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
-| [iPad Pro (4th Gen, A12Z) (12.9", 2020)](/devices/ipad-pro/ipad-pro-4th-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
-| iPad Pro (2nd Gen, A12X) (11", 2020) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
-| [iPad Pro (3rd Gen, A12X) (12.9", 2018)](/devices/ipad-pro/ipad-pro-3rd-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
-| iPad Pro (A12X, 11", 2018) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
+| [iPad Pro (8th Gen, M5)](/devices/ipad-pro/ipad-pro-8th-gen) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
+| [iPad Pro (7th Gen, M4)](/devices/ipad-pro/ipad-pro-7th-gen) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
+| [iPad Pro (6th Gen, M2)](/devices/ipad-pro/ipad-pro-6th-gen) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
+| iPad Pro (4th Gen, M2) (11", 2022) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
+| [iPad Pro (5th Gen, M1) (2021)](/devices/ipad-pro/ipad-pro-5th-gen) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
+| iPad Pro (3rd Gen, M1) (11", 2021) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
+| [iPad Pro (4th Gen, A12Z) (12.9", 2020)](/devices/ipad-pro/ipad-pro-4th-gen) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
+| iPad Pro (2nd Gen, A12X) (11", 2020) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
+| [iPad Pro (3rd Gen, A12X) (12.9", 2018)](/devices/ipad-pro/ipad-pro-3rd-gen) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
+| iPad Pro (A12X, 11", 2018) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
 | [iPad Pro (2nd Gen, A10X) (12.9", 2017)](/devices/ipad-pro/ipad-pro-2nd-gen) | <span class="status status--latest">iPadOS 17.7.11</span> |
 | [iPad Pro (A9X, 12.9", 2016)](/devices/ipad-pro/ipad-pro) | <span class="status status--latest">iPadOS 16.7.16</span> |
 
@@ -111,10 +111,10 @@ iPad Pros are more difficult to identify (They have two series!). Find your CPU 
 | Model | Latest bypassable iPadOS version |
 | --- | --- |
 | iPad Air (8th Gen) | <span class="status status--none">None</span> |
-| [iPad Air (7th Gen)](/devices/ipad-air/ipad-air-7th-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
-| [iPad Air (6th Gen)](/devices/ipad-air/ipad-air-6th-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
-| [iPad Air (5th Gen)](/devices/ipad-air/ipad-air-5th-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
-| [iPad Air (4th Gen)](/devices/ipad-air/ipad-air-4th-gen) | <span class="status status--compatible">iPadOS 26.1 (26.2 beta 1)</span> |
+| [iPad Air (7th Gen)](/devices/ipad-air/ipad-air-7th-gen) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
+| [iPad Air (6th Gen)](/devices/ipad-air/ipad-air-6th-gen) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
+| [iPad Air (5th Gen)](/devices/ipad-air/ipad-air-5th-gen) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
+| [iPad Air (4th Gen)](/devices/ipad-air/ipad-air-4th-gen) | <span class="status status--compatible">iPadOS 26.1[^1]</span> |
 | [iPad Air (3rd Gen)](/devices/ipad-air/ipad-air-3rd-gen) | <span class="status status--latest">iPadOS 26.7.1</span> |
 | [iPad Air (2nd Gen)](/devices/ipad-air/ipad-air-2nd-gen) | <span class="status status--latest">iPadOS 15.8.8</span> |
 | [iPad Air](/devices/ipad-air/ipad-air) | <span class="status status--latest">iOS 12.5.8</span> |
@@ -126,5 +126,7 @@ iPad Pros are more difficult to identify (They have two series!). Find your CPU 
 | [iPod Touch (7th Gen)](/devices/ipod-touch/ipod-touch-7) | <span class="status status--latest">iOS 15.8.8</span> |
 | [iPod Touch (6th Gen)](/devices/ipod-touch/ipod-touch-6) | <span class="status status--latest">iOS 12.5.8</span> |
 | [iPod Touch (5th Gen)](/devices/ipod-touch/ipod-touch-5) | <span class="status status--latest">iOS 9.3.5</span> |
+
+[^1]: While bypassing is possible on iOS versions up to 26.2 beta 1, the chances of this version being on an iDevice is very rare, and thus is excluded.
 
 <footer class="chart-footer">For educational purposes only. Respect device ownership and local laws.</footer>
