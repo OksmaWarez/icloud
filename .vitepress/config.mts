@@ -16,6 +16,9 @@ export default defineConfig({
         const id = slf.rules.footnote_anchor_name!(tokens, idx, options, env, slf)
         return ` <a href="#fnref${id}" class="footnote-backref">\u21a9\uFE0E</a>`
       }
+      md.renderer.rules.footnote_caption = (tokens, idx) => {
+        return `[${Number(tokens[idx].meta.id) + 1}]`
+      }
     }
   },
   title: "iCloud Bypass Guide",
