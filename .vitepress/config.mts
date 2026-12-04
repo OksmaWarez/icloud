@@ -10,6 +10,12 @@ export default defineConfig({
       md.use(footnote, multimdTable, {
         rowspan: true, // Enables column/row merging syntax
       })
+      md.renderer.rules.footnote_anchor = (tokens, idx, options, env, slf) => {
+        if (tokens[idx].meta.subId > 0) return ''
+
+        const id = slf.rules.footnote_anchor_name!(tokens, idx, options, env, slf)
+        return ` <a href="#fnref${id}" class="footnote-backref">\u21a9\uFE0E</a>`
+      }
     }
   },
   title: "iCloud Bypass Guide",
