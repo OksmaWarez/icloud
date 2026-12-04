@@ -17,7 +17,7 @@ description: Different firmware versions will require different steps to bypass 
 | 18.6.1 | 26.1[^1] | [Using Hackt1vator (A12+)](/guides/using-hackt1vator-a12) | ^^ |
 | 18.0 | 18.6 | [Using Bookra1n](/guides/using-bookra1n) | ^^ |
 | 14.0 | 17.7 | [Using R1nderpest](/guides/using-r1nderpest)/[Using bookra1n](/guides/using-bookra1n) | ^^ |
-| 13.0 | 13.7 | - | ^^ |
+| 13.0 | 13.7 | [Using iFRPFILE](/guides/using-ifrpfile) | ^^ |
 
 [^1]: While bypassing is possible on iOS versions up to 26.2 beta 1, the chances of this version being on an iDevice is very rare, and thus is excluded.
 
