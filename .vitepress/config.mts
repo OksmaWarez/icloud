@@ -1,12 +1,13 @@
 import { defineConfig } from 'vitepress'
 import multimdTable from 'markdown-it-multimd-table'
+import footnote from 'markdown-it-footnote'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   base: '/icloud/',
   markdown: {
     config: (md) => {
-      md.use(multimdTable, {
+      md.use(footnote, multimdTable, {
         rowspan: true, // Enables column/row merging syntax
       })
     }
