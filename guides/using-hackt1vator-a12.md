@@ -36,6 +36,7 @@ This can be a harder problem to solve but it may have to do with the following
 
 - Run ``/bin/bash -c "$(curl -fsSL https://hackt1vator.com/install.sh)"``.
 - Install Xcode.
+
 ::: note
 Installation may require an Apple ID, see [this](https://xcodereleases.com/)
 :::
