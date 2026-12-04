@@ -38,7 +38,9 @@ This can be a harder problem to solve but it may have to do with the following
 - Install Xcode.
 
 ::: note
+
 Installation may require an Apple ID, see [this](https://xcodereleases.com/)
+
 :::
 
 - Use a newer version of MacOS or try on Windows.
